@@ -42,7 +42,7 @@ my own dissertation model against it.
 
 ## A data alignment note
 
-The data was fetched with `gb-bm-data` 0.1.0, which numbered demand and generation-mix settlement periods from 00:00 UTC. That is two periods behind the official numbering in British Summer Time, so those features are misaligned with the price target by an hour for about seven months a year. Version 0.2.0 fixes it, and `utc_index=True` gives the old numbering back. I have not re-run these reproductions. In my dissertation model the same issue changed the day-ahead error by 0.014%, but I have not checked it for these models.
+The data was fetched with `gb-bm-data` 0.1.0, which numbered demand and generation-mix settlement periods from 00:00 UTC. That is two periods behind the official numbering in British Summer Time, so those features are misaligned with the price target by an hour for about seven months a year. Version 0.2.0 fixes it, and `utc_index=True` gives the old numbering back. The fetch scripts pass `utc_index=True`, so a new run uses the same numbering as the saved results. I have not re-run these reproductions. In my dissertation model the same issue changed the day-ahead error by 0.014%, but I have not checked it for these models.
 
 ## Setup
 
@@ -59,6 +59,10 @@ python tests/test_smoke.py
 
 This root-level check does not fetch data or retrain any model. Full
 reproduction still uses the commands in each subfolder README.
+
+## Data attribution
+
+Contains BMRS data (c) Elexon Limited copyright and database right 2026. Carbon intensity data from the [Carbon Intensity API](https://carbonintensity.org.uk/), CC BY 4.0. The CSV files under `lucas-2020-reproduction/data/` come from these two sources and are not covered by the MIT licence.
 
 ## References
 

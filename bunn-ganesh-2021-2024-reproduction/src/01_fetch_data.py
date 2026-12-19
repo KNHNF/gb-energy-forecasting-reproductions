@@ -29,12 +29,12 @@ def main() -> None:
     print(f"  {len(prices)} rows -> data/raw/system_prices.csv")
 
     print(f"Fetching demand outturn {START} to {END} ...")
-    demand = bmrs.get_demand_outturn(START, END)
+    demand = bmrs.get_demand_outturn(START, END, utc_index=True)
     demand.to_csv(RAW_DIR / "demand_outturn.csv", index=False)
     print(f"  {len(demand)} rows -> data/raw/demand_outturn.csv")
 
     print(f"Fetching generation mix {START} to {END} ...")
-    mix = carbon.get_generation_mix(START, END)
+    mix = carbon.get_generation_mix(START, END, utc_index=True)
     mix.to_csv(RAW_DIR / "generation_mix.csv", index=False)
     print(f"  {len(mix)} rows -> data/raw/generation_mix.csv")
 

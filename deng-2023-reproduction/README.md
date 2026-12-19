@@ -118,7 +118,7 @@ Requires `bunn-ganesh-2021-2024-reproduction`'s raw data to already exist
 (`../bunn-ganesh-2021-2024-reproduction/data/raw/system_prices.csv`).
 
 ```bash
-pip install -e ../gb-bm-data
+pip install git+https://github.com/KNHNF/gb-bm-data
 pip install -r requirements.txt
 python src/01_build_features.py
 python src/02_bilstm_model.py

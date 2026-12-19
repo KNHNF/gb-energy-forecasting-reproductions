@@ -3,4 +3,4 @@ numpy
 scikit-learn>=1.4
 xgboost>=2.0
 pyarrow
--e ../gb-bm-data
+gb-bm-data @ git+https://github.com/KNHNF/gb-bm-data

@@ -178,7 +178,7 @@ Full results: `results/ganesh_bunn_2024_comparison.json`.
 ## Reproducing this
 
 ```bash
-pip install -e ../gb-bm-data
+pip install git+https://github.com/KNHNF/gb-bm-data
 pip install -r requirements.txt
 python src/01_fetch_data.py                # ~35-50 min, largest fetch in this data layer's portfolio
 python src/02_build_features.py

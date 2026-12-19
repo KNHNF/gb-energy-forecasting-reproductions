@@ -204,7 +204,7 @@ the actual finding worth reporting, not a bug to be tuned away.
 ## Reproducing this
 
 ```bash
-pip install -e ../gb-bm-data
+pip install git+https://github.com/KNHNF/gb-bm-data
 pip install -r requirements.txt
 
 # main run (2023-2025)
